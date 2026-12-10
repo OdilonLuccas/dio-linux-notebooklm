@@ -1,57 +1,46 @@
-Caderno Temático — Linux e Administração de Sistemas
-Contexto
+# 🐧 Caderno de Linux e Administração de Sistemas
 
-Este projeto foi desenvolvido como parte de um desafio da DIO, utilizando a Inteligência Artificial como ferramenta de aprendizagem ativa, pesquisa, organização e revisão de conhecimentos.
+Miniguia de estudos de **Linux e administração de sistemas**, montado com o **NotebookLM** como ferramenta de aprendizagem ativa: reuni fontes confiáveis, fiz perguntas à IA, conferi cada resposta nas fontes e guardei os prompts para reutilizar.
 
-O tema escolhido para o meu Caderno Temático foi Linux e Administração de Sistemas, uma área diretamente relacionada à infraestrutura de TI, servidores, suporte técnico, segurança e computação em nuvem.
+> Desafio do bootcamp da DIO. O tema foi escolhido porque é a base do meu trabalho em suporte N2 e infraestrutura.
 
-A escolha do tema surgiu do interesse em aprofundar meus conhecimentos sobre o ecossistema GNU/Linux e compreender não apenas os comandos utilizados no terminal, mas também os conceitos que estão por trás do funcionamento do sistema.
+## 📚 O que o caderno cobre
 
-Durante os estudos, foram explorados conceitos como:
+| Bloco | Assuntos |
+|---|---|
+| Fundamentos | GNU/Linux e sua história, kernel, distribuições, arquitetura monolítica modular |
+| Por dentro do sistema | User space e kernel space, system calls, processos, memória, sistemas de arquivos |
+| Administração | Permissões e propriedade (`chmod`, `chown`, `chgrp`, `sudo`), gerenciadores de pacotes |
+| Segurança | Controle de acesso, SELinux, AppArmor, eBPF |
+| Dia a dia | Metodologia de troubleshooting para problemas comuns |
 
-GNU/Linux e sua história;
-Kernel Linux;
-Distribuições Linux;
-Arquitetura monolítica modular;
-User Space e Kernel Space;
-System Calls;
-Gerenciamento de processos;
-Gerenciamento de memória;
-Sistemas de arquivos;
-Permissões e propriedade de arquivos;
-chmod, chown, chgrp e sudo;
-Gerenciadores de pacotes;
-Segurança e controle de acesso;
-SELinux e AppArmor;
-eBPF;
-Troubleshooting;
-Administração de sistemas Linux.
+## 🎯 Objetivos
 
-O material foi organizado a partir de fontes técnicas, documentação oficial, artigos especializados e conteúdos educacionais, utilizando o NotebookLM para auxiliar na análise, questionamento e consolidação das informações.
+- Diferenciar Linux, kernel e distribuição, e entender como o kernel gerencia processos, memória, dispositivos e rede.
+- Praticar o modelo de permissões e os comandos de administração mais usados.
+- Criar um roteiro de **troubleshooting** útil em laboratório e no suporte.
+- Usar a IA de forma **crítica**: toda resposta conferida nas fontes selecionadas.
+- Deixar **prompts reutilizáveis** para continuar estudando.
 
-Objetivos
-Objetivo geral
+## 🗂️ Estrutura
 
-Construir uma base sólida de conhecimento sobre Linux e Administração de Sistemas, relacionando conceitos teóricos com situações práticas encontradas no dia a dia de profissionais de infraestrutura e suporte de TI.
+| Pasta / arquivo | Conteúdo |
+|---|---|
+| [`fontes/fontes.md`](fontes/fontes.md) | Documentação oficial, artigos e materiais usados |
+| [`prompts/engenharia-de-prompts.md`](prompts/engenharia-de-prompts.md) | Prompts que funcionaram, prontos para reutilizar |
+| [`evidencias/imagens/`](evidencias/imagens/) | Painel e mapa mental gerados no NotebookLM |
+| [`evidencias/Relátorios/`](evidencias/) | Relatório técnico gerado a partir das fontes |
+| [`evidencias/Audio/`](evidencias/Audio/) | Resumo em áudio ("Do hobby de Torvalds à infraestrutura global") |
 
-Objetivos específicos
-Compreender o que é GNU/Linux e diferenciar Linux, Kernel Linux e Distribuição Linux;
-Entender a arquitetura e o funcionamento básico do Kernel Linux;
-Conhecer os principais componentes responsáveis pelo gerenciamento de processos, memória, dispositivos, rede e sistemas de arquivos;
-Aprender a estrutura básica do sistema de arquivos Linux;
-Compreender o modelo de permissões baseado em usuário, grupo e outros;
-Praticar comandos como chmod, chown, chgrp e sudo;
-Conhecer ferramentas utilizadas na administração e diagnóstico de sistemas;
-Entender conceitos fundamentais de segurança e controle de acesso;
-Desenvolver uma metodologia de troubleshooting para problemas comuns;
-Conhecer diferentes famílias de distribuições Linux e seus principais gerenciadores de pacotes;
-Utilizar a Inteligência Artificial de forma crítica, verificando as respostas obtidas a partir das fontes selecionadas;
-Criar prompts reutilizáveis que possam continuar sendo utilizados durante meus estudos de Linux e Administração de Sistemas.
-Resultado esperado
+## 🖼️ Evidências
 
-Ao final deste projeto, o objetivo é possuir um miniguia de estudos de Linux e Administração de Sistemas, organizado de forma que possa ser utilizado tanto para revisão dos conceitos quanto como referência durante atividades práticas em laboratório.
+<p align="center">
+  <img src="evidencias/imagens/NotebookLM%20Mind%20Map.png" width="640" alt="Mapa mental do caderno no NotebookLM"/>
+</p>
 
-Mais do que reunir informações, a proposta é documentar o processo de aprendizagem, incluindo as perguntas realizadas à Inteligência Artificial, as fontes utilizadas, os resultados obtidos e as dificuldades encontradas durante a pesquisa.
+## 💡 O que aprendi sobre estudar com IA
+
+A IA acelera a organização do conteúdo, mas só é confiável quando presa a boas fontes. Restringir o NotebookLM aos documentos escolhidos e conferir as respostas evitou informações erradas e deixou um material que uso como referência no home lab.
 
 <!-- portfolio-links -->
 ---
