@@ -58,7 +58,9 @@ Mais do que reunir informações, a proposta é documentar o processo de aprendi
 
 ### 🔗 Faz parte do meu portfólio
 Trilha **Suporte e infraestrutura** em [odilonluccas.github.io](https://odilonluccas.github.io/#p-linux), onde mostro como meus projetos se conectam.
+
 **Projetos relacionados:** [Monitor GLPI](https://github.com/OdilonLuccas/glpi-ticket-monitor)
+
 **Em desenvolvimento (privado):** Home lab (TCC)
 
 [Portfólio](https://odilonluccas.github.io) · [LinkedIn](https://www.linkedin.com/in/odilonluccas) · [GitHub](https://github.com/OdilonLuccas)
