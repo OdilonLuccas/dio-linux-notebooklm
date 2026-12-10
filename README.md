@@ -52,3 +52,13 @@ Resultado esperado
 Ao final deste projeto, o objetivo é possuir um miniguia de estudos de Linux e Administração de Sistemas, organizado de forma que possa ser utilizado tanto para revisão dos conceitos quanto como referência durante atividades práticas em laboratório.
 
 Mais do que reunir informações, a proposta é documentar o processo de aprendizagem, incluindo as perguntas realizadas à Inteligência Artificial, as fontes utilizadas, os resultados obtidos e as dificuldades encontradas durante a pesquisa.
+
+<!-- portfolio-links -->
+---
+
+### 🔗 Faz parte do meu portfólio
+Trilha **Suporte e infraestrutura** em [odilonluccas.github.io](https://odilonluccas.github.io/#p-linux), onde mostro como meus projetos se conectam.
+**Projetos relacionados:** [Monitor GLPI](https://github.com/OdilonLuccas/glpi-ticket-monitor)
+**Em desenvolvimento (privado):** Home lab (TCC)
+
+[Portfólio](https://odilonluccas.github.io) · [LinkedIn](https://www.linkedin.com/in/odilonluccas) · [GitHub](https://github.com/OdilonLuccas)
